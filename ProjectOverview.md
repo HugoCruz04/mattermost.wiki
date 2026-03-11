@@ -3,8 +3,6 @@
 - Upstream: https://github.com/mattermost/mattermost
 - Homepage: https://mattermost.com
 
-This repository (`HugoCruz04/mattermost`) is a fork of the upstream Mattermost project.
-
 ## What this project is
 Mattermost is an open-source platform for secure collaboration across the software development lifecycle. It is commonly used as a self-hosted team messaging/collaboration solution with an ecosystem of plugins and integrations.
 
@@ -14,8 +12,6 @@ Mattermost is an open-source platform for secure collaboration across the softwa
 Evidence (recent snapshot):
 - The latest commits visible in this fork are dated 2026-03-10 and 2026-03-11.
 - The fork was pushed on 2026-03-11 (suggesting it was recently synced/updated).
-
-Note: the GitHub API snapshot used here only returned the latest 5 commits, so review the full commit history for a complete picture:
 - https://github.com/HugoCruz04/mattermost/commits/master
 
 ## How important is it?
@@ -29,14 +25,7 @@ Typical uses:
 - Plugin-oriented workflows (e.g., playbooks and operational processes)
 
 ## Technologies involved (high level)
-From the repository metadata snapshot, GitHub did not report a primary language breakdown for this fork. However, recent commit messages indicate areas of work that suggest a multi-component web product, including:
-- Web-client concerns (e.g., text formatting / RegExp changes)
-- Plugins (e.g., Playbooks plugin updates)
-- Import/migration tooling (e.g., Slack import improvements)
-- End-to-end testing and external service integration tests (e.g., LibreTranslate E2E stabilization)
-
-For an exact tech stack list (languages, frameworks, build tools), inspect key files in the repository such as:
-- `go.mod`, `package.json`, and client/server directories (if present)
+Mattermost relies on a high-performance backend written in Go (Golang), with PostgreSQL serving as its primary database for persistent storage. The web frontend is built using React and TypeScript, and this exact web application is wrapped in Electron to power the installable desktop apps for Windows, macOS, and Linux. For mobile devices, Mattermost uses React Native for its iOS and Android applications, allowing it to share core state management logic with the web client while still delivering native mobile interface components.
 
 ## Development phase vs maintenance/evolution phase
 The project appears to be in a **mature maintenance + ongoing evolution** phase (regular incremental improvements, plugin updates, test stabilization, import workflow improvements), rather than an early prototype phase.
