@@ -21,8 +21,6 @@ Note: the GitHub API snapshot used here only returned the latest 5 commits, so r
 ## How important is it?
 Mattermost (upstream) is a large and widely visible open-source project, as indicated by the large fork/network footprint in GitHub metadata.
 
-This specific repository is a personal fork (newly created, with no independent stars/watchers yet), so its importance is primarily as a fork/customization point of a major upstream codebase.
-
 ## What is it suitable for?
 Typical uses:
 - Running a self-hosted, secure collaboration/chat platform
@@ -44,7 +42,7 @@ For an exact tech stack list (languages, frameworks, build tools), inspect key f
 The project appears to be in a **mature maintenance + ongoing evolution** phase (regular incremental improvements, plugin updates, test stabilization, import workflow improvements), rather than an early prototype phase.
 
 ## Issues / backlog
-In this fork, GitHub Issues are disabled, so there is no issue list to evaluate here.
+At this time there are 538 issues open and a lot of them are recent. So there is a lot to be done.
 
-To assess backlog and bugs, check the upstream issue tracker:
+To assess full backlog and bugs, check the upstream issue tracker:
 - https://github.com/mattermost/mattermost/issues
