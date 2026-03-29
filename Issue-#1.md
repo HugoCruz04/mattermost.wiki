@@ -13,9 +13,9 @@ The issue describes the following requirements:
 
 - The message should display a countdown timer in the chat that updates visually (e.g., `05:00` → `04:59` → …).
 
-- When the timer reaches zero, a notification should be sent in the thread or channel, with an optional sound or highlight.
+- When the timer reaches zero, a notification should be sent in the thread or channel.
 
-- The timer should appear as a formatted message block. Hovering shows remaining time.
+- The timer should appear as a formatted message block.
 
 - The feature should help teams coordinate time-sensitive actions, improving productivity without leaving the chat. Useful for standups, deployments, breaks, and quick reminders.
 
@@ -30,17 +30,19 @@ The source files created or modified for this issue were:
 
   - **command_timer_test.go** — New file. Unit tests covering empty arguments, invalid duration format, zero duration, valid timer creation, and cancelled (deleted) timer behavior.
 
-  - **en.json** — Modified. Adds 8 new i18n translation entries for the timer command: `api.command_timer.name`, `.desc`, `.hint`, `.empty`, `.invalid_format`, `.invalid_duration`, `.create_failed`, `.expired`, and `.expired_no_message`.
+  - **en.json** — Modified. Adds 8 new i18n translation entries for the timer command.
 
 - **Client-side (React / TypeScript)**
 
   - **timer_message.tsx** — New file. A `TimerMessage` React component that reads the `expire_at` prop from the post, runs a `setInterval` countdown, and renders a styled badge showing the remaining time or an "expired" state.
 
-  - **timer_message.scss** — New file. Styles for the `TimerMessage` component: inline-flex badge with themed colors (`--button-bg`, `--button-color`), tabular-nums for the countdown digits, and an `.expired` state using `--error-text`.
+  - **timer_message.scss** — New file. Styles for the `TimerMessage` component.
 
   - **timer_message.test.tsx** — New file. Unit tests for the `TimerMessage` component covering: active countdown rendering, expired state, missing `expire_at` prop, deleted post, and RHS styling.
 
   - **post_markdown.tsx** — Modified. Imports `TimerMessage` and conditionally wraps `custom_timer` posts in a container that shows the countdown badge alongside the markdown content.
+
+  - **post_markdown.test.tsx** — Modified. Adds test cases asserting that `custom_timer` posts render the `TimerMessage` component and that regular posts are unaffected.
 
   - **constants.tsx** — Modified. Adds `CUSTOM_TIMER: 'custom_timer'` to the `PostTypes` object.
 
