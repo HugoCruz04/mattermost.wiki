@@ -83,4 +83,4 @@ The implementation is split across UI wiring, persistence, decision logic, and t
    - Snapshot updates confirm UI section integration and rendering stability.
 
 **Submit the Fix**  
-A pull request was submitted on the project's GitHub and can be found at **[Insert PR Link]**.
+A pull request was submitted on the project's GitHub and can be found at https://github.com/mattermost/mattermost/pull/36209.
